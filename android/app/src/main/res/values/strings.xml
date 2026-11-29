@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Radio 1nicaFM</string>
+    <string name="title_activity_main">Radio 1nicaFM</string>
+    <string name="package_name">com.radio1nicafm.app</string>
+    <string name="custom_url_scheme">com.radio1nicafm.app</string>
+</resources>

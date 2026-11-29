@@ -1,2 +1,13 @@
-/build/*
-!/build/.npmkeep
+node_modules/
+www/
+.env
+.env.*
+!.env.example
+.idea/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/**/*.jks
+android/**/*.keystore
