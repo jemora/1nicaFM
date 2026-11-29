@@ -1,0 +1,56 @@
+.station-description {
+    color: #fff;
+    opacity: 0.6;
+}
+.station-img {
+    border: 3px solid #ffffff00;
+    padding: 0.15rem;
+}
+.player-artwork {
+    padding: 0.75rem;
+    border-radius: 1rem;
+    background-color: #ffffff00;
+}
+.player-artwork img {
+    border-radius: 0.65rem;
+    box-shadow: var(--shadow-xl);
+}
+.player-cover-image {
+    animation: bga 60s linear infinite;
+}
+@keyframes bga {
+    50% {
+        transform: scale(2);
+    }
+}
+.items-start {
+    align-items: flex-start;
+    margin-top: 15px;
+}
+#install-app {
+    --btn-fs: 0.75rem;
+    --btn-gap: 0.3rem;
+    padding: 0.5rem 0.65rem;
+    white-space: nowrap;
+}
+#install-app[hidden] {
+    display: none;
+}
+.player-status {
+    max-width: 400px;
+    color: #fff;
+    font-size: 0.8rem;
+    text-align: center;
+}
+.player-status:empty {
+    display: none;
+}
+.player-copyright {
+    max-width: 400px;
+    color: #fff;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    text-align: center;
+}
+
+
